@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Problem Solver - Template Based</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/template1.css">
+    <link rel="stylesheet" href="css/template2.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="app-container">
+        
+        <!-- Header -->
+        <header class="header">
+            <h1>📐 Math Problem Solver</h1>
+            <div class="status">
+                Backend: <span id="backend-status">Checking...</span>
+            </div>
+        </header>
+
+        <!-- Problem Selection Section -->
+        <section class="selector-section" id="selector-section">
+            <div class="card">
+                <h2>Select Problem Type</h2>
+                <p class="subtitle">Choose a problem to solve using pre-designed templates</p>
+
+                <!-- Problem Type Selector -->
+                <div class="form-group">
+                    <label>Problem Type</label>
+                    <select id="problem-type" class="input-select">
+                        <option value="">-- Select Problem Type --</option>
+                        <!-- ✅ FIXED: Match config.js keys -->
+                        <option value="pythagorean">Pythagorean Triplet (Template 1)</option>
+                        <option value="compound-interest">Compound Interest (Template 2)</option>
+                        <option value="simple-interest">Simple Interest (Template 1)</option>
+                    </select>
+                </div>
+
+                <!-- Dynamic Input Form -->
+                <div id="input-form"></div>
+
+                <!-- Action Buttons -->
+                <div class="button-group" id="button-group" style="display: none;">
+                    <button id="solve-btn" class="btn btn-primary">🚀 Solve & Show Template</button>
+                    <button id="reset-btn" class="btn btn-secondary">🔄 Reset</button>
+                </div>
+            </div>
+
+            <!-- Instructions -->
+            <div class="card instructions">
+                <h3>📋 Instructions</h3>
+                <ul>
+                    <li><strong>Template 1</strong> - Used for linear arithmetic problems (Pythagorean, Simple Interest)</li>
+                    <li><strong>Template 2</strong> - Used for exponential/power problems (Compound Interest)</li>
+                    <li>Select a problem type and enter values</li>
+                    <li>Click "Solve & Show Template" to see the solution</li>
+                    <li>The solution will be displayed in the appropriate pre-designed template</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Template Display Section (Hidden initially) -->
+        <section class="template-section" id="template-section" style="display: none;">
+            <div class="template-controls">
+                <button id="back-btn" class="btn btn-back">← Back to Selection</button>
+                <button id="screenshot-btn" class="btn btn-secondary">📸 Take Screenshot</button>
+                <button id="print-btn" class="btn btn-secondary">🖨️ Print</button>
+            </div>
+
+            <!-- Template will be loaded here -->
+            <div id="template-container"></div>
+        </section>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/templateFiller.js"></script>
+    <script src="js/problemSelector.js"></script>
+</body>
+</html>
