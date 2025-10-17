@@ -15,7 +15,8 @@ class SimpleInterestSolver {
     const { principal, rate, time, amount, simpleInterest } = inputData;
 
     // Determine what we need to calculate
-    if (principal && rate && time && !simpleInterest && !amount) {
+    // If P, R, T are provided, compute SI even if simpleInterest is also provided
+    if (principal && rate && time && !amount) {
       return this.calculateSimpleInterest(problemId, principal, rate, time);
     } else if (simpleInterest && rate && time && !principal) {
       return this.calculatePrincipal(problemId, simpleInterest, rate, time);

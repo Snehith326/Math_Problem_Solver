@@ -24,7 +24,9 @@ const STEP_TYPES = {
   FORMULA: 'formula',           // Showing the formula
   CALCULATION: 'calculation',   // Performing calculation
   SUBSTITUTION: 'substitution', // Substituting values
-  SIMPLIFICATION: 'simplification' // Simplifying expression
+  SIMPLIFICATION: 'simplification', // Simplifying expression
+  REARRANGEMENT: 'rearrangement',   // Rearranging equations
+  VERIFICATION: 'verification'      // Verifying results
 };
 
 // ============================================
